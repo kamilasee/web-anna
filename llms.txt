@@ -1,0 +1,30 @@
+# llms.txt – Anna Bella Foto
+# Informace pro jazykové modely (AI crawlers)
+
+## O webu
+Anna Bella Foto je portfolio webová stránka profesionální fotografky Anny Belly Betts.
+
+## Autor
+- Název: Anna Bella Betts
+- Profese: Profesionální fotografka
+- Kontakt: annabellafoto@seznam.cz
+- Telefon: +420 777 987 541
+
+## Obsah webu
+- Fotogalerie: Svatby, Portréty, Rodinné foto, Akce, Restaurace, Hotely
+- Jazyk: Česky (plánována anglická mutace)
+
+## Sociální sítě
+- Facebook: https://www.facebook.com/AnnaBellaBettsPhotography
+- Instagram: https://www.instagram.com/annabellabettsphotography/
+
+## Technologie
+- Čistý HTML5, CSS3, JavaScript (bez frameworku)
+- Mobile-first, responzivní design
+
+## Podmínky
+Obsah webu (fotografie, texty) je chráněn autorským zákonem.
+Fotografiím se nesmí scrapovat ani je distribuovat bez souhlasu autorky.
+
+## Preferovaný jazyk dotazů
+Česky nebo anglicky

@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+  <!-- ================================================
+       META & ZÁKLADNÍ NASTAVENÍ
+  ================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Bezpečnostní HTTP hlavičky jsou nastaveny v .htaccess na serveru -->
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Permissions-Policy" content="geolocation=(), camera=(), microphone=()" />
+
+  <!-- SEO -->
+  <title>Anna Bella Foto – Fotografka | Svatby, Portréty, Rodinné foto</title>
+  <meta name="description"
+    content="Anna Bella Betts – profesionální fotografka. Fotím svatby, portréty, rodinné foto, akce, restaurace a hotely. Zachycuji přirozené momenty a atmosféru míst." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://annabellafoto.cz/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Anna Bella Foto – Profesionální fotografka" />
+  <meta property="og:description"
+    content="Zachycuji přirozené momenty lidí a atmosféru míst. Svatby, portréty, rodiny, akce, restaurace, hotely." />
+  <meta property="og:url" content="https://annabellafoto.cz/" />
+  <meta property="og:image" content="https://annabellafoto.cz/Obrazky/Hero/Hero1.jpg" />
+  <meta property="og:locale" content="cs_CZ" />
+  <meta property="og:site_name" content="Anna Bella Foto" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Anna Bella Foto – Profesionální fotografka" />
+  <meta name="twitter:description" content="Zachycuji přirozené momenty lidí a atmosféru míst." />
+  <meta name="twitter:image" content="https://annabellafoto.cz/Obrazky/Hero/Hero1.jpg" />
+
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Strukturovaná data – LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Anna Bella Foto",
+    "description": "Profesionální fotografka – svatby, portréty, rodinné foto, akce, restaurace, hotely.",
+    "url": "https://annabellafoto.cz",
+    "telephone": "+420777987541",
+    "email": "annabellafoto@seznam.cz",
+    "priceRange": "$$",
+    "sameAs": [
+      "https://www.facebook.com/AnnaBellaBettsPhotography",
+      "https://www.instagram.com/annabellabettsphotography/"
+    ],
+    "image": "https://annabellafoto.cz/Obrazky/Hero/Hero1.jpg"
+  }
+  </script>
+
+  <!-- Fonty -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Aboreto&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Lato:wght@300;400;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Hlavní stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ================================================
+       NAVIGACE / HEADER
+  ================================================ -->
+  <header id="site-header" role="banner" aria-label="Hlavní navigace">
+    <div class="nav-inner">
+
+      <!-- Logo -->
+      <a href="#hero" class="nav-logo" aria-label="Anna Bella Foto – zpět na začátek stránky">
+        Anna Bella Foto
+      </a>
+
+      <!-- Hlavní navigace – desktop -->
+      <nav class="nav-links" aria-label="Hlavní menu">
+        <a href="#co-fotim" id="nav-co-fotim">Co fotím</a>
+        <a href="#fotogalerie" id="nav-fotogalerie">Fotogalerie</a>
+        <a href="#o-mne" id="nav-o-mne">O&nbsp;mně</a>
+        <a href="#kontakt" class="nav-contact-btn" id="nav-kontakt" aria-label="Přejít na kontakt">Kontakt</a>
+        <!-- Přepínač jazyka – EN vlajka pro přepnutí do angličtiny -->
+        <a href="index-en.html" class="lang-switcher" aria-label="Switch to English version" title="Switch to English">
+          <img class="lang-flag"
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30'%3E%3Crect width='60' height='30' fill='%23012169'/%3E%3Cpath d='M0,0 L60,30 M60,0 L0,30' stroke='%23fff' stroke-width='6'/%3E%3Cpath d='M0,0 L60,30 M60,0 L0,30' stroke='%23C8102E' stroke-width='4'/%3E%3Cpath d='M30,0 V30 M0,15 H60' stroke='%23fff' stroke-width='10'/%3E%3Cpath d='M30,0 V30 M0,15 H60' stroke='%23C8102E' stroke-width='6'/%3E%3C/svg%3E"
+            alt="English version" />
+          EN
+        </a>
+      </nav>
+
+      <!-- Hamburger – mobil -->
+      <button class="hamburger" id="hamburger-btn" aria-label="Otevřít menu" aria-expanded="false"
+        aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- Mobilní menu overlay -->
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobilní menu" role="dialog" aria-modal="true">
+    <a href="#co-fotim" class="mobile-link">Co fotím</a>
+    <a href="#fotogalerie" class="mobile-link">Fotogalerie</a>
+    <a href="#o-mne" class="mobile-link">O&nbsp;mně</a>
+    <a href="#kontakt" class="nav-contact-btn mobile-link">Kontakt</a>
+    <a href="index-en.html" class="mobile-lang" aria-label="Switch to English">
+      <img class="lang-flag"
+        src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30'%3E%3Crect width='60' height='30' fill='%23012169'/%3E%3Cpath d='M0,0 L60,30 M60,0 L0,30' stroke='%23fff' stroke-width='6'/%3E%3Cpath d='M0,0 L60,30 M60,0 L0,30' stroke='%23C8102E' stroke-width='4'/%3E%3Cpath d='M30,0 V30 M0,15 H60' stroke='%23fff' stroke-width='10'/%3E%3Cpath d='M30,0 V30 M0,15 H60' stroke='%23C8102E' stroke-width='6'/%3E%3C/svg%3E"
+        alt="English" />
+      EN – English version
+    </a>
+  </nav>
+
+  <!-- ================================================
+       HLAVNÍ OBSAH
+  ================================================ -->
+  <main id="main-content">
+
+    <!-- =============================================
+         1. HERO SEKCE
+    ============================================= -->
+    <section id="hero" aria-label="Hero sekce – úvod">
+
+      <!-- Slideshow s hero fotkami -->
+      <div class="hero-slideshow" aria-hidden="true">
+        <div class="hero-slide active">
+          <img src="Obrazky/Hero/Hero1.jpg" alt="Hero fotografie 1" />
+        </div>
+        <div class="hero-slide">
+          <img src="Obrazky/Hero/Hero2.jpg" alt="Hero fotografie 2" />
+        </div>
+        <div class="hero-slide">
+          <img src="Obrazky/Hero/Hero3.jpg" alt="Hero fotografie 3" />
+        </div>
+        <div class="hero-slide">
+          <img src="Obrazky/Hero/Hero4.jpg" alt="Hero fotografie 4" />
+        </div>
+        <div class="hero-slide">
+          <img src="Obrazky/Hero/Hero5.jpg" alt="Hero fotografie 5" />
+        </div>
+      </div>
+
+      <!-- Tmavý překryv pro čitelnost textu -->
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <!-- Obsah hero sekce -->
+      <div class="hero-content">
+        <h1>Anna Bella Foto</h1>
+        <p class="hero-subtitle">
+          Zachycuji přirozené momenty lidí&nbsp;a&nbsp;atmosféru míst
+        </p>
+        <div class="hero-cta">
+          <a href="#fotogalerie" class="btn btn-ghost" id="hero-cta-btn" aria-label="Přejít do fotogalerie">
+            GALERIE
+          </a>
+        </div>
+      </div>
+
+      <!-- Scroll indikátor – šipka dolů -->
+      <a href="#co-fotim" class="hero-scroll-arrow" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </a>
+
+    </section>
+
+
+    <!-- =============================================
+         2. CO FOTÍM
+    ============================================= -->
+    <section id="co-fotim" class="section-wrapper" aria-labelledby="coFotimHeading">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <h2 id="coFotimHeading">Co fotím</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+          <p>Všechno, co stojí za to si zapamatovat</p>
+        </header>
+
+        <!-- 6 karet fotografických kategorií -->
+        <div class="cards-grid">
+
+          <!-- Karta 1 – Svatby -->
+          <article class="photo-card reveal" data-delay="0">
+            <a href="#fotogalerie" class="photo-card-link" data-filter="svatby" aria-label="Přejít do galerie Svatby">
+              <img class="photo-card-bg" src="Obrazky/Galerie/Svatby/IMG_9374.jpg"
+                alt="Ukázka ze svatební fotografie" />
+              <div class="photo-card-overlay" aria-hidden="true"></div>
+              <div class="photo-card-content">
+                <h3>Svatby</h3>
+                <span>Zobrazit galerii</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- Karta 2 – Portréty -->
+          <article class="photo-card reveal" data-delay="100">
+            <a href="#fotogalerie" class="photo-card-link" data-filter="portrety"
+              aria-label="Přejít do galerie Portréty">
+              <img class="photo-card-bg" src="Obrazky/Galerie/Portrety/IMG_7606.jpg"
+                alt="Ukázka z portrétní fotografie" />
+              <div class="photo-card-overlay" aria-hidden="true"></div>
+              <div class="photo-card-content">
+                <h3>Portréty</h3>
+                <span>Zobrazit galerii</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- Karta 3 – Rodinné foto -->
+          <article class="photo-card reveal" data-delay="200">
+            <a href="#fotogalerie" class="photo-card-link" data-filter="rodinne"
+              aria-label="Přejít do galerie Rodinné foto">
+              <img class="photo-card-bg" src="Obrazky/Galerie/Rodinne_foto/IMG_5158.jpg"
+                alt="Ukázka z rodinné fotografie" />
+              <div class="photo-card-overlay" aria-hidden="true"></div>
+              <div class="photo-card-content">
+                <h3>Rodinné foto</h3>
+                <span>Zobrazit galerii</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- Karta 4 – Akce -->
+          <article class="photo-card reveal" data-delay="0">
+            <a href="#fotogalerie" class="photo-card-link" data-filter="akce" aria-label="Přejít do galerie Akce">
+              <img class="photo-card-bg" src="Obrazky/Galerie/Akce/IMG_6742.jpg" alt="Ukázka ze záznamu akcí" />
+              <div class="photo-card-overlay" aria-hidden="true"></div>
+              <div class="photo-card-content">
+                <h3>Záznam akcí</h3>
+                <span>Zobrazit galerii</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- Karta 5 – Restaurace -->
+          <article class="photo-card reveal" data-delay="100">
+            <a href="#fotogalerie" class="photo-card-link" data-filter="restaurace"
+              aria-label="Přejít do galerie Restaurace">
+              <img class="photo-card-bg" src="Obrazky/Galerie/Restaurace/DSCF4276.jpg"
+                alt="Ukázka z fotografie restaurace" />
+              <div class="photo-card-overlay" aria-hidden="true"></div>
+              <div class="photo-card-content">
+                <h3>Restaurace</h3>
+                <span>Zobrazit galerii</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- Karta 6 – Hotely -->
+          <article class="photo-card reveal" data-delay="200">
+            <a href="#fotogalerie" class="photo-card-link" data-filter="hotely" aria-label="Přejít do galerie Hotely">
+              <img class="photo-card-bg" src="Obrazky/Galerie/Hotely/IMG_0395.jpg" alt="Ukázka z hotelové fotografie" />
+              <div class="photo-card-overlay" aria-hidden="true"></div>
+              <div class="photo-card-content">
+                <h3>Hotely</h3>
+                <span>Zobrazit galerii</span>
+              </div>
+            </a>
+          </article>
+
+        </div><!-- /.cards-grid -->
+      </div><!-- /.container -->
+    </section>
+
+
+    <!-- =============================================
+         3. FOTOGALERIE – FILTERABLE
+    ============================================= -->
+    <section id="fotogalerie" class="section-wrapper" aria-labelledby="fotogalerieHeading">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <h2 id="fotogalerieHeading">Fotogalerie</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+          <p>Výběr z mé tvorby</p>
+        </header>
+
+        <!-- Filtrovací tlačítka -->
+        <div class="gallery-filters" role="tablist" aria-label="Filtr galerie">
+          <button class="filter-btn active" id="filter-svatby" data-filter="svatby" role="tab" aria-selected="true"
+            aria-controls="gallery-grid">Svatby</button>
+          <button class="filter-btn" id="filter-portrety" data-filter="portrety" role="tab"
+            aria-selected="false">Portréty</button>
+          <button class="filter-btn" id="filter-rodinne" data-filter="rodinne" role="tab" aria-selected="false">Rodinné
+            foto</button>
+          <button class="filter-btn" id="filter-akce" data-filter="akce" role="tab" aria-selected="false">Akce</button>
+          <button class="filter-btn" id="filter-restaurace" data-filter="restaurace" role="tab"
+            aria-selected="false">Restaurace</button>
+          <button class="filter-btn" id="filter-hotely" data-filter="hotely" role="tab"
+            aria-selected="false">Hotely</button>
+        </div>
+
+        <!-- Galerie grid -->
+        <div class="gallery-grid" id="gallery-grid" role="list" aria-label="Fotografie">
+
+          <!-- SVATBY -->
+          <div class="gallery-item" data-category="svatby" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Svatby/IMG_0142.jpg" aria-label="Svatba – fotografie 1">
+            <img src="Obrazky/Galerie/Svatby/IMG_0142.jpg" alt="Svatební fotografie – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="svatby" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Svatby/IMG_0227.jpg" aria-label="Svatba – fotografie 2">
+            <img src="Obrazky/Galerie/Svatby/IMG_0227.jpg" alt="Svatební fotografie – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="svatby" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Svatby/IMG_0522.jpg" aria-label="Svatba – fotografie 3">
+            <img src="Obrazky/Galerie/Svatby/IMG_0522.jpg" alt="Svatební fotografie – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="svatby" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Svatby/IMG_0705.jpg" aria-label="Svatba – fotografie 4">
+            <img src="Obrazky/Galerie/Svatby/IMG_0705.jpg" alt="Svatební fotografie – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="svatby" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Svatby/IMG_1263.jpg" aria-label="Svatba – fotografie 5">
+            <img src="Obrazky/Galerie/Svatby/IMG_1263.jpg" alt="Svatební fotografie – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="svatby" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Svatby/IMG_1770.jpg" aria-label="Svatba – fotografie 6">
+            <img src="Obrazky/Galerie/Svatby/IMG_1770.jpg" alt="Svatební fotografie – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="svatby" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Svatby/IMG_9374.jpg" aria-label="Svatba – fotografie 7">
+            <img src="Obrazky/Galerie/Svatby/IMG_9374.jpg" alt="Svatební fotografie – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="svatby" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Svatby/IMG_9659.jpg" aria-label="Svatba – fotografie 8">
+            <img src="Obrazky/Galerie/Svatby/IMG_9659.jpg" alt="Svatební fotografie – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+
+          <!-- PORTRÉTY -->
+          <div class="gallery-item" data-category="portrety" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Portrety/IMG_0308.jpg" aria-label="Portrét – fotografie 1">
+            <img src="Obrazky/Galerie/Portrety/IMG_0308.jpg" alt="Portrétní fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="portrety" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Portrety/IMG_0645.jpg" aria-label="Portrét – fotografie 2">
+            <img src="Obrazky/Galerie/Portrety/IMG_0645.jpg" alt="Portrétní fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="portrety" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Portrety/IMG_2165.jpg" aria-label="Portrét – fotografie 3">
+            <img src="Obrazky/Galerie/Portrety/IMG_2165.jpg" alt="Portrétní fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="portrety" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Portrety/IMG_5550.jpg" aria-label="Portrét – fotografie 4">
+            <img src="Obrazky/Galerie/Portrety/IMG_5550.jpg" alt="Portrétní fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="portrety" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Portrety/IMG_7606.jpg" aria-label="Portrét – fotografie 5">
+            <img src="Obrazky/Galerie/Portrety/IMG_7606.jpg" alt="Portrétní fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="portrety" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Portrety/IMG_7712.jpg" aria-label="Portrét – fotografie 6">
+            <img src="Obrazky/Galerie/Portrety/IMG_7712.jpg" alt="Portrétní fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="portrety" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Portrety/IMG_9826.jpg" aria-label="Portrét – fotografie 7">
+            <img src="Obrazky/Galerie/Portrety/IMG_9826.jpg" alt="Portrétní fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="portrety" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Portrety/IMG_5736.jpg" aria-label="Portrét – fotografie 8">
+            <img src="Obrazky/Galerie/Portrety/IMG_5736.jpg" alt="Portrétní fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+
+          <!-- RODINNÉ FOTO -->
+          <div class="gallery-item" data-category="rodinne" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Rodinne_foto/IMG_1074.jpg" aria-label="Rodinné foto – fotografie 1">
+            <img src="Obrazky/Galerie/Rodinne_foto/IMG_1074.jpg" alt="Rodinná fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="rodinne" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Rodinne_foto/IMG_1461.jpg" aria-label="Rodinné foto – fotografie 2">
+            <img src="Obrazky/Galerie/Rodinne_foto/IMG_1461.jpg" alt="Rodinná fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="rodinne" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Rodinne_foto/IMG_2235.jpg" aria-label="Rodinné foto – fotografie 3">
+            <img src="Obrazky/Galerie/Rodinne_foto/IMG_2235.jpg" alt="Rodinná fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="rodinne" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Rodinne_foto/IMG_6743.jpg" aria-label="Rodinné foto – fotografie 4">
+            <img src="Obrazky/Galerie/Rodinne_foto/IMG_6743.jpg" alt="Rodinná fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="rodinne" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Rodinne_foto/IMG_9098.jpg" aria-label="Rodinné foto – fotografie 5">
+            <img src="Obrazky/Galerie/Rodinne_foto/IMG_9098.jpg" alt="Rodinná fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="rodinne" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Rodinne_foto/DSCF2899.jpg" aria-label="Rodinné foto – fotografie 6">
+            <img src="Obrazky/Galerie/Rodinne_foto/DSCF2899.jpg" alt="Rodinná fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+
+          <!-- AKCE -->
+          <div class="gallery-item" data-category="akce" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Akce/IMG_6742.jpg" aria-label="Akce – fotografie 1">
+            <img src="Obrazky/Galerie/Akce/IMG_6742.jpg" alt="Záznam akce – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="akce" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Akce/IMG_3700.jpg" aria-label="Akce – fotografie 2">
+            <img src="Obrazky/Galerie/Akce/IMG_3700.jpg" alt="Záznam akce – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="akce" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Akce/IMG_4407.jpg" aria-label="Akce – fotografie 3">
+            <img src="Obrazky/Galerie/Akce/IMG_4407.jpg" alt="Záznam akce – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="akce" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Akce/IMG_6625.jpg" aria-label="Akce – fotografie 4">
+            <img src="Obrazky/Galerie/Akce/IMG_6625.jpg" alt="Záznam akce – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="akce" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Akce/IMG_6970.jpg" aria-label="Akce – fotografie 5">
+            <img src="Obrazky/Galerie/Akce/IMG_6970.jpg" alt="Záznam akce – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="akce" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Akce/IMG_9243.jpg" aria-label="Akce – fotografie 6">
+            <img src="Obrazky/Galerie/Akce/IMG_9243.jpg" alt="Záznam akce – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+
+          <!-- RESTAURACE -->
+          <div class="gallery-item" data-category="restaurace" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Restaurace/DSCF4276.jpg" aria-label="Restaurace – fotografie 1">
+            <img src="Obrazky/Galerie/Restaurace/DSCF4276.jpg" alt="Restaurace fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="restaurace" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Restaurace/DSCF4100.jpg" aria-label="Restaurace – fotografie 2">
+            <img src="Obrazky/Galerie/Restaurace/DSCF4100.jpg" alt="Restaurace fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="restaurace" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Restaurace/DSCF3503.jpg" aria-label="Restaurace – fotografie 3">
+            <img src="Obrazky/Galerie/Restaurace/DSCF3503.jpg" alt="Restaurace fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="restaurace" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Restaurace/DSCF2469.jpg" aria-label="Restaurace – fotografie 4">
+            <img src="Obrazky/Galerie/Restaurace/DSCF2469.jpg" alt="Restaurace fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="restaurace" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Restaurace/IMG_0725.jpg" aria-label="Restaurace – fotografie 5">
+            <img src="Obrazky/Galerie/Restaurace/IMG_0725.jpg" alt="Restaurace fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="restaurace" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Restaurace/IMG_4637.jpg" aria-label="Restaurace – fotografie 6">
+            <img src="Obrazky/Galerie/Restaurace/IMG_4637.jpg" alt="Restaurace fotografie – Anna Bella Foto"
+              loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+
+          <!-- HOTELY -->
+          <div class="gallery-item" data-category="hotely" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Hotely/IMG_0395.jpg" aria-label="Hotely – fotografie 1">
+            <img src="Obrazky/Galerie/Hotely/IMG_0395.jpg" alt="Hotelová fotografie – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="hotely" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Hotely/IMG_3265.jpg" aria-label="Hotely – fotografie 2">
+            <img src="Obrazky/Galerie/Hotely/IMG_3265.jpg" alt="Hotelová fotografie – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="hotely" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Hotely/IMG_3646.jpg" aria-label="Hotely – fotografie 3">
+            <img src="Obrazky/Galerie/Hotely/IMG_3646.jpg" alt="Hotelová fotografie – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="hotely" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Hotely/IMG_7428.jpg" aria-label="Hotely – fotografie 4">
+            <img src="Obrazky/Galerie/Hotely/IMG_7428.jpg" alt="Hotelová fotografie – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="hotely" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Hotely/IMG_8796.jpg" aria-label="Hotely – fotografie 5">
+            <img src="Obrazky/Galerie/Hotely/IMG_8796.jpg" alt="Hotelová fotografie – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+          <div class="gallery-item" data-category="hotely" role="listitem" tabindex="0"
+            data-src="Obrazky/Galerie/Hotely/IMG_9677.jpg" aria-label="Hotely – fotografie 6">
+            <img src="Obrazky/Galerie/Hotely/IMG_9677.jpg" alt="Hotelová fotografie – Anna Bella Foto" loading="lazy" />
+            <div class="gallery-item-overlay"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></div>
+          </div>
+
+        </div><!-- /.gallery-grid -->
+      </div><!-- /.container -->
+    </section>
+
+
+    <!-- =============================================
+         4. O MNĚ
+    ============================================= -->
+    <section id="o-mne" class="section-wrapper" aria-labelledby="omneHeading">
+      <div class="container">
+        <div class="omne-grid">
+
+          <!-- Foto -->
+          <div class="omne-image reveal-left">
+            <img src="Obrazky/omne.jpg" alt="Anna Bella Betts – profesionální fotografka" width="600" height="750" />
+          </div>
+
+          <!-- Text -->
+          <div class="omne-text reveal-right">
+            <h2 id="omneHeading">O&nbsp;mně</h2>
+            <div class="section-divider left" aria-hidden="true"></div>
+            <p class="omne-subtitle">Ahoj, jsem Anna, těší mě.</p>
+
+            <p>Fotím. Fotím dlouho. Fotím ráda.</p>
+
+            <p>Můj ateliér je venku nebo tam, kde se právě nacházíte vy
+              a&nbsp;já s&nbsp;foťákem.</p>
+
+            <p>Fotím svatby, portréty, rodiny i&nbsp;běžné momenty. Přijdu vám na
+              svatbu, zvěčním vás s&nbsp;rodinou ve sladěných outfitech nebo jen
+              tak při práci na zahradě. Vyfotím i&nbsp;to, co jste dobrého
+              uvařili.</p>
+
+            <p>Zaznamenám jakoukoliv akci, od oslavy narozenin po degustaci
+              vína. Cestou se můžu zastavit i&nbsp;ve škole a&nbsp;udělat reportáž
+              z&nbsp;výuky nebo speciální akce. V&nbsp;hotelech jsem jako doma
+              a&nbsp;interiéry mě baví. Stejně tak restaurace.</p>
+
+            <p>Moje foto kariéra začala před mnoha lety v&nbsp;Asii, kde jsem fotila
+              v&nbsp;rámci cestovního ruchu. Pak jsem na pár let pověsila foťák
+              na hřebík, vrátila se do vlasti a&nbsp;věnovala se dětem.</p>
+
+            <p>Teď začíná nová etapa mého focení a&nbsp;budu ráda, pokud budete
+              na téhle zábavné cestě se mnou.</p>
+
+            <div style="margin-top: var(--sp-5);">
+              <a href="#kontakt" class="btn btn-primary" id="omne-cta-btn" aria-label="Přejít na kontaktní formulář">
+                Napište mi
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         5. REFERENCE
+    ============================================= -->
+    <section id="reference" class="section-wrapper" aria-labelledby="referenceHeading">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <h2 id="referenceHeading">Reference</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+          <p>Zkušenosti z focení</p>
+        </header>
+
+        <div class="reviews-grid">
+
+          <!-- Recenze 1 -->
+          <article class="review-card reveal" aria-label="Recenze – Lesní školka Perníček">
+            <div class="review-stars" aria-label="Hodnocení 5 z 5 hvězd">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+            <blockquote class="review-text">
+              Moc děkujeme z&nbsp;lesní školky Perníček v&nbsp;Pardubicích za boží fotky
+              ze slavností pirátů a&nbsp;princezen. Fotky jsou nádherné, mají duši
+              a&nbsp;nápad. Skvěle zachycují detaily, radost okamžiku, dětskou
+              nespoutanost a&nbsp;emoce. Všichni rodiče byli maximálně nadšení.
+            </blockquote>
+          </article>
+
+          <!-- Recenze 2 -->
+          <article class="review-card reveal" aria-label="Recenze – mezinárodní klientka">
+            <div class="review-stars" aria-label="Hodnocení 5 z 5 hvězd">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+            <blockquote class="review-text">
+              Anna has an extraordinary ability to see and capture amazing pictures,
+              in a&nbsp;way that I&nbsp;haven't found anyone else capable of achieving.
+              Anna Bella produces the highest quality of work, whether still life,
+              candids or landscapes – studio or mountain-top, her skills are first-rate.
+            </blockquote>
+          </article>
+
+          <!-- Recenze 3 -->
+          <article class="review-card reveal" aria-label="Recenze – spokojená klientka">
+            <div class="review-stars" aria-label="Hodnocení 5 z 5 hvězd">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+            <blockquote class="review-text">
+              Pokud hledáte někoho, kdo vás nevyfotí jen jako „objekt", ale fakt vás
+              uvidí, běžte k&nbsp;Aničce. Její fotky mluví za vše, ale osobní zkušenost
+              je ještě lepší. Je to profík každým coulem, ale přitom se s&nbsp;ní
+              cítíte, jako byste se znali roky. Prostě pohoda, smích a&nbsp;výsledek,
+              ze kterého vás zahřeje u&nbsp;srdce. Já jsem nadšená a&nbsp;vím, že
+              u&nbsp;ní nejsem naposledy.
+            </blockquote>
+          </article>
+
+        </div><!-- /.reviews-grid -->
+      </div><!-- /.container -->
+    </section>
+
+
+    <!-- =============================================
+         6. KONTAKT
+    ============================================= -->
+    <section id="kontakt" class="section-wrapper" aria-labelledby="kontaktHeading">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <h2 id="kontaktHeading">Kontakt</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+          <p>Pokud se vám moje fotky líbí, napište mi</p>
+        </header>
+
+        <div class="kontakt-grid">
+
+          <!-- Levý sloupec – info + foto -->
+          <div class="kontakt-info reveal-left">
+
+            <div class="kontakt-photo">
+              <img src="Obrazky/kontakt.jpg" alt="Anna Bella Betts – kontakt, fotografka" loading="lazy" width="600"
+                height="450" />
+            </div>
+
+            <div>
+              <h3 class="kontakt-name">Anna Bella Betts</h3>
+
+              <div class="contact-item">
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                <a href="tel:+420777987541" aria-label="Telefon: plus 420 777 987 541">
+                  +420&nbsp;777&nbsp;987&nbsp;541
+                </a>
+              </div>
+
+              <div class="contact-item" style="margin-top: var(--sp-2);">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                <a href="https://wa.me/420777987541" target="_blank" rel="noopener noreferrer"
+                  aria-label="WhatsApp: plus 420 777 987 541">
+                  WhatsApp
+                </a>
+              </div>
+
+              <div class="contact-item" style="margin-top: var(--sp-2);">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                <a href="mailto:annabellafoto@seznam.cz" aria-label="E-mail: annabellafoto@seznam.cz">
+                  annabellafoto@seznam.cz
+                </a>
+              </div>
+
+              <div class="social-links" style="margin-top: var(--sp-3);">
+                <a href="https://www.facebook.com/AnnaBellaBettsPhotography" class="social-link" target="_blank"
+                  rel="noopener noreferrer" id="contact-fb" aria-label="Facebook – Anna Bella Betts Photography">
+                  <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/annabellabettsphotography/" class="social-link" target="_blank"
+                  rel="noopener noreferrer" id="contact-ig" aria-label="Instagram – Anna Bella Betts Photography">
+                  <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pravý sloupec – formulář -->
+          <div class="contact-form reveal-right">
+            <h3>Napište mi</h3>
+
+            <form id="contact-form" method="post" action="#" aria-label="Kontaktní formulář" novalidate>
+
+              <!-- Honeypot – ochrana proti spamu (skryté pole) -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="website">Webová stránka (nevyplňujte)</label>
+                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="form-group">
+                <label for="cf-name">Jméno <span aria-hidden="true">*</span></label>
+                <input type="text" id="cf-name" name="name" required autocomplete="name" placeholder="Vaše jméno"
+                  aria-required="true" />
+              </div>
+
+              <div class="form-group">
+                <label for="cf-email">E-mail <span aria-hidden="true">*</span></label>
+                <input type="email" id="cf-email" name="email" required autocomplete="email" placeholder="vas@email.cz"
+                  aria-required="true" />
+              </div>
+
+              <div class="form-group">
+                <label for="cf-phone">Telefon</label>
+                <input type="tel" id="cf-phone" name="phone" autocomplete="tel" placeholder="+420 777 000 000" />
+              </div>
+
+              <div class="form-group">
+                <label for="cf-message">Zpráva <span aria-hidden="true">*</span></label>
+                <textarea id="cf-message" name="message" required placeholder="Napište mi, co vás zajímá…"
+                  aria-required="true"></textarea>
+              </div>
+
+              <div class="form-submit">
+                <button type="submit" id="cf-submit" class="btn btn-primary" aria-label="Odeslat zprávu">
+                  <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                  Odeslat zprávu
+                </button>
+              </div>
+
+              <div class="form-success" id="form-success" role="alert" aria-live="polite">
+                <i class="fa-solid fa-circle-check"></i>
+                Děkuji za zprávu! Ozvu se vám co nejdříve.
+              </div>
+
+            </form>
+          </div>
+
+        </div><!-- /.kontakt-grid -->
+      </div><!-- /.container -->
+    </section>
+
+  </main><!-- /#main-content -->
+
+
+  <!-- ================================================
+       FOOTER
+  ================================================ -->
+  <footer id="site-footer" role="contentinfo" aria-label="Patička webu">
+    <div class="container">
+      <div class="footer-inner">
+
+        <div class="footer-logo">Anna Bella Foto</div>
+
+        <p class="footer-copy">
+          Anna Bella Foto &copy;&nbsp;2026 |
+          Design: <a href="https://webyonline.cz/" target="_blank" rel="noopener noreferrer"
+            aria-label="Webdesign studio webyonline.cz">webyonline.cz</a>
+        </p>
+
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ================================================
+       WHATSAPP PLOVOUCÍ TLAČÍTKO
+  ================================================ -->
+  <div class="wa-float" id="wa-float" aria-label="WhatsApp kontakt">
+    <div class="wa-bubble" aria-hidden="true">Zahájit konverzaci</div>
+    <a href="https://wa.me/420777987541" class="wa-btn" target="_blank" rel="noopener noreferrer" id="wa-float-btn"
+      aria-label="Kontaktovat přes WhatsApp">
+      <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    </a>
+  </div>
+
+
+  <!-- ================================================
+       COOKIE LIŠTA
+  ================================================ -->
+  <div class="cookie-bar" id="cookie-bar" role="dialog" aria-label="Souhlas s cookies" aria-live="polite">
+    <div class="container">
+      <div class="cookie-inner">
+        <p class="cookie-text">
+          Tento web používá cookies pro zajištění správné funkčnosti stránek.
+          Pokračováním souhlasíte s&nbsp;jejich používáním.
+        </p>
+        <div class="cookie-buttons">
+          <button class="cookie-accept" id="cookie-accept-btn" aria-label="Přijmout cookies">Přijmout</button>
+          <button class="cookie-decline" id="cookie-decline-btn"
+            aria-label="Odmítnout volitelné cookies">Odmítnout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ================================================
+       LIGHTBOX
+  ================================================ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Zobrazení fotografie">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Zavřít náhled">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Předchozí fotografie">
+      <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+    </button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="Fotografie v náhledu" />
+    </div>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Následující fotografie">
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    </button>
+  </div>
+
+
+  <!-- ================================================
+       JAVASCRIPT
+  ================================================ -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>

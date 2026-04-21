@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stránka nenalezena – Anna Bella Foto</title>
+  <meta name="description" content="Stránka nebyla nalezena." />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://annabellafoto.cz/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Webiny iconset (wa-icon) -->
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.15.0/cdn/shoelace-autoloader.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.15.0/cdn/themes/light.css" />
+
+  <!-- Fonty -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Aboreto&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --color-primary: #964818;
+      --color-primary-light: #EFDCCE;
+      --color-bg: #FBF7F3;
+      --color-text: #333333;
+      --color-text-muted: #7a6a5f;
+      --font-heading: 'Aboreto', serif;
+      --font-body: 'Cormorant Garamond', serif;
+      --font-ui: 'Lato', sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--color-bg);
+      color: var(--color-text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .error-icon {
+      font-size: 5rem;
+      color: var(--color-primary-light);
+      margin-bottom: 1.5rem;
+    }
+
+    /* Fallback ikona přes Font Awesome pokud wa-icon není dostupný */
+    .fallback-icon {
+      font-size: 5rem;
+      color: var(--color-primary-light);
+      margin-bottom: 1.5rem;
+    }
+
+    h1 {
+      font-family: var(--font-heading);
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      font-weight: 400;
+      color: var(--color-primary);
+      margin-bottom: 1rem;
+      letter-spacing: 0.04em;
+    }
+
+    p {
+      font-family: var(--font-body);
+      font-size: 1.15rem;
+      font-style: italic;
+      color: var(--color-text-muted);
+      margin-bottom: 2rem;
+    }
+
+    .btn-home {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 36px;
+      background: var(--color-primary);
+      color: #FBF7F3;
+      border-radius: 100px;
+      font-family: var(--font-ui);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background 0.3s ease, transform 0.3s ease;
+    }
+
+    .btn-home:hover {
+      background: #7a3912;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Ikona gruntičeho obličeje dle zadání -->
+  <div class="error-icon" aria-hidden="true">
+    <wa-icon name="face-frown" variant="regular" style="font-size: 5rem; color: #EFDCCE;"></wa-icon>
+  </div>
+
+  <h1>Stránka nenalezena</h1>
+  <p>Omlouváme se, tato stránka neexistuje nebo byla přesunuta.</p>
+  <a href="/" class="btn-home" aria-label="Zpět na úvodní stránku">
+    ← Zpět na úvod
+  </a>
+
+</body>
+</html>
